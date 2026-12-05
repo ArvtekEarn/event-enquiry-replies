@@ -1,0 +1,24 @@
+{
+  "name": "event-enquiry-replies",
+  "displayName": "Event Enquiry Replies",
+  "version": "0.1.0",
+  "description": "Fast, accurate replies to wedding and event enquiries for European venues and vendors: date and weekday check against booked dates or .ics, quote maths, scam flags, reply in FR/NL/DE/EN/IT/ES.",
+  "author": {
+    "name": "ArvtekEarn",
+    "url": "https://github.com/ArvtekEarn"
+  },
+  "homepage": "https://github.com/ArvtekEarn/event-enquiry-replies",
+  "repository": "https://github.com/ArvtekEarn/event-enquiry-replies",
+  "license": "MIT",
+  "keywords": [
+    "wedding",
+    "events",
+    "venues",
+    "small-business",
+    "email",
+    "quotes"
+  ],
+  "skills": [
+    "./skill/"
+  ]
+}

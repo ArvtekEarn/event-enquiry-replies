@@ -15,7 +15,9 @@ Nothing is sent, nothing leaves your machine except what your AI assistant sees.
 ```
 npx skills add ArvtekEarn/event-enquiry-replies
 ```
-or copy `skill/event-enquiry-replies/` into `~/.claude/skills/`.
+In Claude Code, as a plugin: `/plugin install event-enquiry-replies --marketplace ArvtekEarn/arvtek-skills`
+
+Or copy `skill/event-enquiry-replies/` into `~/.claude/skills/`.
 
 Copy `profile.example.md` to `vendor-profile.md` in your working folder and fill it in; export your calendar to
 `booked.ics` or keep a `booked.txt` (one date per line).
