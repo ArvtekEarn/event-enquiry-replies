@@ -19,6 +19,8 @@ In Claude Code, as a plugin: `/plugin install event-enquiry-replies --marketplac
 
 Or copy `skill/event-enquiry-replies/` into `~/.claude/skills/`.
 
+**Claude.ai (web, desktop app; Free plan too):** download [`event-enquiry-replies.zip`](https://github.com/ArvtekEarn/event-enquiry-replies/releases/latest/download/event-enquiry-replies.zip), then in Claude: Customize → Skills → **+** → Upload a skill. Code execution must be on (Settings → Capabilities). Paste your filled-in profile into the chat, or into a Project's instructions so it stays. On claude.ai, attach your calendar export (`.ics`) to the chat.
+
 Copy `profile.example.md` to `vendor-profile.md` in your working folder and fill it in; export your calendar to
 `booked.ics` or keep a `booked.txt` (one date per line).
 
