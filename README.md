@@ -25,8 +25,7 @@ Copy `profile.example.md` to `vendor-profile.md` in your working folder and fill
 `booked.ics` or keep a `booked.txt` (one date per line).
 
 ## About this version
-This is the script-free edition (branch `directory`, made for Claude's plugin directory): Claude does the date,
-weekday, availability and quote checks itself, following the steps in `SKILL.md`. The `main` branch has the same
-skill plus an optional offline checker script and tests, for Claude Code users.
+This edition runs no code: Claude does the date, weekday, availability and quote checks itself, following the
+steps in `SKILL.md`.
 
 MIT. Unofficial, as-is: check dates and prices before you send.
