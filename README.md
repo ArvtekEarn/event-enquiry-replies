@@ -19,26 +19,14 @@ In Claude Code, as a plugin: `/plugin install event-enquiry-replies --marketplac
 
 Or copy `skill/event-enquiry-replies/` into `~/.claude/skills/`.
 
-**Claude.ai (web, desktop app; Free plan too):** download [`event-enquiry-replies.zip`](https://github.com/ArvtekEarn/event-enquiry-replies/releases/latest/download/event-enquiry-replies.zip), then in Claude: Customize → Skills → **+** → Upload a skill. Code execution must be on (Settings → Capabilities). Paste your filled-in profile into the chat, or into a Project's instructions so it stays. On claude.ai, attach your calendar export (`.ics`) to the chat.
+**Claude.ai (web, desktop app; Free plan too):** download [`event-enquiry-replies.zip`](https://github.com/ArvtekEarn/event-enquiry-replies/releases/latest/download/event-enquiry-replies.zip), then in Claude: Customize → Skills → **+** → Upload a skill. Paste your filled-in profile into the chat, or into a Project's instructions so it stays. On claude.ai, attach your calendar export (`.ics`) to the chat.
 
 Copy `profile.example.md` to `vendor-profile.md` in your working folder and fill it in; export your calendar to
 `booked.ics` or keep a `booked.txt` (one date per line).
 
-## The checker alone
-```
-python3 skill/event-enquiry-replies/scripts/enquiry_check.py enquiry.txt --booked booked.txt \
-        --per-guest 95 --fixed 2500 --min-spend 9000 --deposit 30
-```
-```
-language: fr    event: wedding
-date: Sat 2027-06-12: BOOKED (peak Fri/Sat), in 190 days
-guests: 120
-budget: 15,000 €
-missing: nothing obvious
-quote: 120 x 95 + 2500 = 13,900.00; total 13,900.00; deposit 30% = 4,170.00, balance 9,730.00
-budget vs quote: +1,100.00
-```
-
-Python 3.9+, standard library only. Tests: `python3 -m unittest discover -s tests`.
+## About this version
+This is the script-free edition (branch `directory`, made for Claude's plugin directory): Claude does the date,
+weekday, availability and quote checks itself, following the steps in `SKILL.md`. The `main` branch has the same
+skill plus an optional offline checker script and tests, for Claude Code users.
 
 MIT. Unofficial, as-is: check dates and prices before you send.
